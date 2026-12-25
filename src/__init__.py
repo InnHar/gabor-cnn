@@ -1,0 +1,1 @@
+"""Standard CNN vs. Gabor CNN comparison on DTD."""
